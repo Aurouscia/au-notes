@@ -1,0 +1,4 @@
+- 只有较新的版本有 docker 容器（2017+）
+- docker pull mcr.azure.cn/mssql/server:2019-latest
+- arm64 版本只有 2022+ 才有，拉取时会自动匹配架构
+- docker pull mcr.azure.cn/mssql/server:2022-latest
